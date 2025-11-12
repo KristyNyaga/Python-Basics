@@ -1,3 +1,57 @@
+print("Hello world")
+# variables
+name = 'Jolene'
+age = 30
+
+print(name)
+print(age)
+
+# Data Types
+# 1. Integer
+weight1 = 58
+# 2. String
+fname = "Joy"
+height = "155.78"
+# 3. Float
+weight0 = 66.5
+# 4. Boolean
+is_boy = True
+is_boy = False
+
+# User Input
+""" weight2 = input("What is your weight(kgs)? ")
+name2 = input("What is your name? ")
+print(name2, weight2)
+
+print("My name is " +name2+ " and I weigh " +weight2+ " kgs.") #can only concatenate strings, when weight2 is int, TypeError
+print(f"My name is {name2} and my weight is {weight2} kgs.") """
+
+# Type Conversion
+""" num1 = input("Enter your first number: ")
+num2 = input("Enter your second number: ")
+sum = int(num1) + int(num2)
+print(sum) """
+
+# algorithm that does summation of 5 values
+""" i = 1
+total = 0
+while i <= 5:
+    grade = float(input("Enter grade between 0-100: "))
+    total += grade
+    i += 1
+# total = round(total, 2)
+print(f"Your total score is {total}") """
+
+total = 0
+for i in range (5):
+    grade = float(input("Enter grade between 0-100: "))
+    total += grade
+print(total)
+
+
+
+
+
 """ #1. Write a program to accept two integer numbers from the user and calculate their product.
 num1= int(input("Enter first number:"))
 num2= int(input("Enter second number:"))
@@ -54,6 +108,6 @@ Takes a user’s input for weight in kilograms.
 Converts the input to a float.
 Calculates the weight in grams and prints: """
 
-kg_weight = float(input("Enter your weight in kilograms:"))
+""" kg_weight = float(input("Enter your weight in kilograms:"))
 grams_weight = int(kg_weight * 1000)
-print(f"Your weight in grams is {grams_weight} grams.")
+print(f"Your weight in grams is {grams_weight} grams.") """
